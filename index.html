@@ -10,13 +10,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>هجانه قهوة وورد | ضيافة مناسبات وباقات ورد في الرياض</title>
-<meta name="description" content="عربة كيترنج وقهوة مع باريستا لمناسباتكم وفعاليات الشركات والجهات الحكومية، وباقات ورد نجهزها بكل حب. هجانه قهوة وورد، حي الازدهار بالرياض.">
+<title>هجانه قهوة وورد | تنسيق حفلات وفعاليات، ورد وضيافة في الرياض</title>
+<meta name="description" content="تنسيق حفلات وفعاليات، كوشات وتنسيقات ورد ومسكة عروس، توزيعات، وعربة قهوة مع باريستا لمناسباتكم وفعاليات الشركات والجهات الحكومية. هجانه قهوة وورد وأنفاس الورد، حي الازدهار بالرياض.">
 <meta name="theme-color" content="#2b1d16">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_SA">
-<meta property="og:title" content="هجانه قهوة وورد | ضيافة مناسبات وباقات ورد">
-<meta property="og:description" content="عربة كيترنج وقهوة مع باريستا لمناسباتكم، وباقات ورد نجهزها بكل حب. حي الازدهار، الرياض.">
+<meta property="og:title" content="هجانه قهوة وورد | تنسيق حفلات وورد وضيافة">
+<meta property="og:description" content="ندلّع مناسبتك: تنسيق حفلات وفعاليات، ورد ومسكة عروس، توزيعات، وعربة قهوة مع باريستا. حي الازدهار، الرياض.">
 <meta property="og:image" content="https://hajanaksa.github.io/images/og.jpg">
 <meta property="og:url" content="https://hajanaksa.github.io/">
 <link rel="canonical" href="https://hajanaksa.github.io/">
@@ -28,7 +28,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "CafeOrCoffeeShop",
+  "@type": ["CafeOrCoffeeShop", "Florist"],
   "name": "هجانه قهوة وورد",
   "url": "https://hajanaksa.github.io/",
   "image": "https://hajanaksa.github.io/images/cafe.jpg",
@@ -41,7 +41,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "addressCountry": "SA"
   },
   "hasMap": "https://www.google.com/maps/search/?api=1&query=%D9%87%D8%AC%D8%A7%D9%86%D9%87&query_place_id=ChIJMf6ikBn9Lj4RUApZrnagA-Y",
-  "sameAs": ["https://instagram.com/higanhksa", "https://www.tiktok.com/@higanhksa"]
+  "sameAs": ["https://instagram.com/higanhksa", "https://instagram.com/rosebksa", "https://www.tiktok.com/@higanhksa"]
 }
 </script>
 <style>
@@ -149,11 +149,35 @@ footer{padding:34px 0 40px;color:var(--coffee);font-size:.95rem}
 footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 footer a{text-decoration:none;font-weight:700}
 
+/* events */
+.ev-grid{display:grid;grid-template-columns:1fr 300px;gap:36px;align-items:start}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0;padding:0;list-style:none}
+.services li{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.alt .services li{background:var(--cream)}
+.services b{display:block;font-size:1.05rem;margin-bottom:2px}
+.services span{color:var(--coffee);font-size:.95rem;line-height:1.6;display:block}
+.reel{margin:0;position:sticky;top:90px}
+.reel video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:24px;background:var(--ink);box-shadow:var(--shadow)}
+.reel figcaption{font-size:.9rem;color:var(--coffee);margin-top:8px;text-align:center}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:34px 0 0;padding:0;list-style:none}
+.gallery li{margin:0}
+.gallery .media{aspect-ratio:4/5;border-radius:16px}
+.types{margin:26px 0 0}
+.band{background:var(--ink);color:var(--cream);padding:46px 0}
+.band .container{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:26px;align-items:start}
+.band h2{color:var(--white);font-size:clamp(1.35rem,1vw + 1rem,1.8rem)}
+.band p{margin:0;color:#e9dccd}
+.band .yr{font-size:2rem;font-weight:800;color:#e7b7c1;line-height:1.2;display:block}
+.flower-cards{margin-top:36px}
+
 /* mobile action bar */
 .action-bar{display:none}
 
 @media (max-width:980px){
   .cards{grid-template-columns:repeat(2,1fr)}
+  .ev-grid{grid-template-columns:1fr}
+  .reel{position:static;max-width:320px;margin:0 auto}
+  .band .container{grid-template-columns:1fr 1fr}
 }
 @media (max-width:760px){
   body{font-size:16px;padding-bottom:78px}
@@ -166,6 +190,9 @@ footer a{text-decoration:none;font-weight:700}
   .card .media{aspect-ratio:16/9}
   .split .media{aspect-ratio:16/10}
   .steps{grid-template-columns:1fr}
+  .services{grid-template-columns:1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .band .container{grid-template-columns:1fr}
   section{padding:52px 0}
   .location-card{padding:26px 22px}
   .cta-row .btn{flex:1 1 100%}
@@ -208,8 +235,10 @@ footer a{text-decoration:none;font-weight:700}
       <b>هجانه</b><span>قهوة وورد</span>
     </a>
     <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#events">تنسيق الحفلات</a>
       <a href="#hospitality">الضيافة</a>
       <a href="#flowers">الورد</a>
+      <a href="#giveaways">التوزيعات</a>
       <a href="#cafe">الكافيه</a>
       <a href="#location">موقعنا</a>
     </nav>
@@ -223,20 +252,71 @@ footer a{text-decoration:none;font-weight:700}
   <div class="container">
     <div>
       <p class="eyebrow"><svg aria-hidden="true"><use href="#i-pin"/></svg>حي الازدهار، الرياض</p>
-      <h1>ضيافة تليق بمناسبتك،<br><em>وقهوة وورد</em> في مكان واحد</h1>
-      <p class="lead">عربة كيترنج وقهوة مع باريستا لمناسباتكم وفعاليات الشركات والجهات الحكومية، وباقات ورد نجهزها لكم بكل حب.</p>
+      <h1>ندلّع مناسبتك بالورد والضيافة،<br><em>قهوة وورد</em> في مكان واحد</h1>
+      <p class="lead">تنسيق حفلات وفعاليات، كوشات وتنسيقات ورد، توزيعات، وعربة قهوة مع باريستا، للأفراد والشركات والجهات الحكومية.</p>
       <div class="cta-row">
-        <a class="btn btn-wa" data-wa="hospitality" href="https://wa.me/966581294778"><svg aria-hidden="true"><use href="#i-chat"/></svg>اطلب عرض ضيافة</a>
+        <a class="btn btn-wa" data-wa="events" href="https://wa.me/966581294778"><svg aria-hidden="true"><use href="#i-chat"/></svg>اطلب عرض لمناسبتك</a>
         <a class="btn btn-rose" data-wa="flowers" href="https://wa.me/966581294778"><svg aria-hidden="true"><use href="#i-rose"/></svg>اطلب باقة ورد</a>
       </div>
       <div class="trust">
         <a href="https://www.google.com/maps/search/?api=1&amp;query=%D9%87%D8%AC%D8%A7%D9%86%D9%87&amp;query_place_id=ChIJMf6ikBn9Lj4RUApZrnagA-Y" target="_blank" rel="noopener" data-track="reviews_click"><span class="star">★ 4.5</span> على قوقل من أكثر من 500 مراجعة</a>
+        <span>ورد وتنسيق حفلات منذ 2019</span>
         <span>ضيافة للشركات والجهات الحكومية</span>
       </div>
     </div>
     <div class="hero-media">
       <figure class="media"><svg aria-hidden="true"><use href="#i-cup"/></svg><img src="images/hero.jpg" alt="عربة الشتاء من هجانه مع قهوة اليوم وهوت شوكلت" fetchpriority="high" style="object-position:50% 55%" onerror="this.remove()"></figure>
       <div class="hero-badge"><svg aria-hidden="true"><use href="#i-rose"/></svg><div>قهوة وورد<small>بمكان واحد</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="events">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">هجانه لتنسيق الحفلات والفعاليات</p>
+      <h2>من الفكرة إلى آخر ضيف، نجهّز مناسبتك كاملة</h2>
+      <p>فريقنا يجهّز المكان قبل الموعد: الورد والديكور، الضيافة، والصوت والإضاءة، وفريق الخدمة. للزواجات والملكات والتخرج والمواليد والأعياد، ولفعاليات الشركات والجهات الحكومية والبنوك.</p>
+    </div>
+    <div class="ev-grid">
+      <ul class="services">
+        <li><b>الكوشة وخلفيات التصوير</b><span>كوشات وخلفيات وديكورات حسب ثيم مناسبتك.</span></li>
+        <li><b>المدخل وستاند التوزيعات</b><span>مدخل متناسق مع ستاند للهدايا والتوزيعات ومرايا.</span></li>
+        <li><b>تنسيق الورد والطاولات</b><span>سنترات للطاولات، أقواس وجدران ورد، واستاند ورد متنقل مع منسّق.</span></li>
+        <li><b>ستيج وصوت وإضاءة</b><span>ستيج بمختلف المقاسات، إضاءات مسرح، سماعات ومايكات وشاشات.</span></li>
+        <li><b>طاولات وكراسي وجلسات</b><span>طاولات وكراسي وجلسات خارجية، ودفايات ومنقل للشتاء.</span></li>
+        <li><b>فريق خدمة وقهوجية</b><span>فريق خدمة للحضور، قهوجية رجال ونساء، وعربة قهوة مع باريستا.</span></li>
+        <li><b>ضيافة وبوفيه</b><span>بوفيه فطور أو غداء أو عشاء، مشاوي وكنافة بالموقع، وعصائر.</span></li>
+        <li><b>أنشطة وترفيه</b><span>ألعاب تحديات وألعاب إلكترونية، ألعاب أطفال، وفرقة عرضة أو عازف عود.</span></li>
+      </ul>
+      <figure class="reel">
+        <video controls muted playsinline preload="none" poster="images/events-poster.jpg" aria-label="فيديو من تجهيزات هجانه لإحدى المناسبات">
+          <source src="media/hajana-events.mp4" type="video/mp4">
+        </video>
+        <figcaption>من تجهيزات فريق هجانه لإحدى المناسبات</figcaption>
+      </figure>
+    </div>
+    <ul class="tags types" aria-label="مناسبات ننسقها">
+      <li>زواجات وملكات</li><li>حفلات تخرج</li><li>استقبال مواليد</li><li>أعياد ومعايدات</li><li>اليوم الوطني</li><li>فعاليات الشركات</li><li>الجهات الحكومية والبنوك</li>
+    </ul>
+    <ul class="gallery" aria-label="من تجهيزاتنا">
+      <li><figure class="media"><img src="images/gal-1.jpg" alt="خلفية بقوس أحمر وتنسيق ورد أحمر من هجانه" loading="lazy" onerror="this.remove()"></figure></li>
+      <li><figure class="media"><img src="images/gal-2.jpg" alt="تجهيز حديقة بأقواس وبالونات وورد أحمر" loading="lazy" onerror="this.remove()"></figure></li>
+      <li><figure class="media"><img src="images/gal-3.jpg" alt="ستاند ضيافة أحمر بطبقات مع ورد" loading="lazy" onerror="this.remove()"></figure></li>
+      <li><figure class="media"><img src="images/gal-4.jpg" alt="طاولات مناسبة مزينة بسنترات ورد" loading="lazy" onerror="this.remove()"></figure></li>
+      <li><figure class="media"><img src="images/gal-5.jpg" alt="تنسيق ورد أبيض مع فراشة مضيئة ومرايا" loading="lazy" onerror="this.remove()"></figure></li>
+      <li><figure class="media"><img src="images/gal-6.jpg" alt="تنسيقات ورد برتقالي على قواعد خشبية" loading="lazy" onerror="this.remove()"></figure></li>
+      <li><figure class="media"><img src="images/gal-7.jpg" alt="ديكور فعالية شركة بألوان استوائية" loading="lazy" onerror="this.remove()"></figure></li>
+      <li><figure class="media"><img src="images/gal-8.jpg" alt="ركن حفلة تخرج مع ورد ومرايا" loading="lazy" onerror="this.remove()"></figure></li>
+    </ul>
+    <ol class="steps" aria-label="كيف ننسق مناسبتك">
+      <li><b>راسلنا واتساب</b><span>بنوع المناسبة والتاريخ والمكان وعدد الضيوف.</span></li>
+      <li><b>نرسل لك التصور والعرض</b><span>حسب ثيم مناسبتك وميزانيتك.</span></li>
+      <li><b>نجهّز المكان قبل الموعد</b><span>وأنت تستقبل ضيوفك على راحتك.</span></li>
+    </ol>
+    <div class="cta-row" style="margin-top:28px">
+      <a class="btn btn-wa" data-wa="events" href="https://wa.me/966581294778"><svg aria-hidden="true"><use href="#i-chat"/></svg>اطلب تنسيق مناسبتك</a>
+      <a class="btn btn-rose" data-wa="weddings" href="https://wa.me/966581294778"><svg aria-hidden="true"><use href="#i-heart"/></svg>تنسيق زواج أو ملكة</a>
     </div>
   </div>
 </section>
@@ -294,15 +374,66 @@ footer a{text-decoration:none;font-weight:700}
 <section id="flowers">
   <div class="container split">
     <div>
-      <p class="eyebrow">أنفاس الورد في هجانه</p>
-      <h2>باقات ورد نجهزها لكم بكل حب</h2>
-      <p class="lead">بوكيهات للهدايا، وتنسيقات للمناسبات، وورد لاستقبال المواليد. قول لنا المناسبة والألوان اللي تحبها، ونجهز لك باقتك.</p>
+      <p class="eyebrow">أنفاس الورد في هجانه · منذ 2019</p>
+      <h2>ورد لكل مناسبة: باقات، تنسيقات، ومسكة عروس</h2>
+      <p class="lead">بوكيهات للهدايا، تنسيقات ورد للمناسبات والفعاليات، ومسكة عروس وورد للكوشة. قول لنا المناسبة والألوان اللي تحبها، ونجهزها لك بكل حب.</p>
       <ul class="tags">
-        <li>بوكيهات</li><li>تنسيقات مناسبات</li><li>ورد مواليد</li><li>هدايا</li>
+        <li>بوكيهات</li><li>تنسيقات مناسبات</li><li>مسكة عروس</li><li>ورد كوشة وطاولات</li><li>استاند ورد متنقل</li><li>جدران وأقواس ورد</li><li>ورد تخرج</li><li>ورد مواليد</li>
       </ul>
       <a class="btn btn-rose" data-wa="flowers" href="https://wa.me/966581294778"><svg aria-hidden="true"><use href="#i-chat"/></svg>اطلب باقتك واتساب</a>
     </div>
     <figure class="media"><svg aria-hidden="true"><use href="#i-rose"/></svg><img src="images/flowers.jpg" alt="باقات ورد من هجانه" loading="lazy" onerror="this.remove()"></figure>
+  </div>
+  <div class="container">
+    <div class="cards flower-cards">
+      <article class="card" id="bouquets">
+        <figure class="media"><svg aria-hidden="true"><use href="#i-rose"/></svg><img src="images/fl-bouquets.jpg" alt="بوكيه ورد وردي وبيج من أنفاس الورد" loading="lazy" onerror="this.remove()"></figure>
+        <div class="card-body">
+          <h3>بوكيهات وباقات</h3>
+          <p>بوكيهات للهدايا والمناسبات بتغليف أنيق، بالألوان اللي تحبها.</p>
+          <a class="btn btn-rose btn-sm" data-wa="flowers" href="https://wa.me/966581294778"><svg aria-hidden="true"><use href="#i-chat"/></svg>اطلب باقتك</a>
+        </div>
+      </article>
+      <article class="card" id="graduation">
+        <figure class="media"><svg aria-hidden="true"><use href="#i-rose"/></svg><img src="images/fl-graduation.jpg" alt="بوكيه تخرج بالورد والبالونات" loading="lazy" onerror="this.remove()"></figure>
+        <div class="card-body">
+          <h3>ورد التخرج والمواليد</h3>
+          <p>بوكيهات تخرج بالبالونات، وورد لاستقبال المولود وتوزيعاته.</p>
+          <a class="btn btn-rose btn-sm" data-wa="flowers" href="https://wa.me/966581294778"><svg aria-hidden="true"><use href="#i-chat"/></svg>اطلب ورد مناسبتك</a>
+        </div>
+      </article>
+      <article class="card" id="event-flowers">
+        <figure class="media"><svg aria-hidden="true"><use href="#i-rose"/></svg><img src="images/fl-arch.jpg" alt="قوس ورد لفعالية خارجية" loading="lazy" onerror="this.remove()"></figure>
+        <div class="card-body">
+          <h3>ورد الفعاليات</h3>
+          <p>أقواس وجدران ورد، سنترات للطاولات، واستاند ورد متنقل مع منسّق للفعالية.</p>
+          <a class="btn btn-rose btn-sm" data-wa="event_flowers" href="https://wa.me/966581294778"><svg aria-hidden="true"><use href="#i-chat"/></svg>اطلب تنسيق ورد</a>
+        </div>
+      </article>
+      <article class="card" id="weddings">
+        <figure class="media"><svg aria-hidden="true"><use href="#i-heart"/></svg><img src="images/fl-wedding.jpg" alt="مسكة عروس بالورد الأبيض" loading="lazy" onerror="this.remove()"></figure>
+        <div class="card-body">
+          <h3>الزواجات والملكات</h3>
+          <p>مسكة عروس، ورد الكوشة والمدخل، وتنسيق الطاولات للزواج والملكة.</p>
+          <a class="btn btn-rose btn-sm" data-wa="weddings" href="https://wa.me/966581294778"><svg aria-hidden="true"><use href="#i-chat"/></svg>رتّب ورد زواجك</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="giveaways">
+  <div class="container split">
+    <figure class="media"><svg aria-hidden="true"><use href="#i-heart"/></svg><img src="images/giveaways.jpg" alt="ستاند توزيعات عطور من أنفاس الورد" loading="lazy" onerror="this.remove()"></figure>
+    <div>
+      <p class="eyebrow">توزيعات هجانه</p>
+      <h2>توزيعات وهدايا لمناسبتك، على حسب ميزانيتك</h2>
+      <p class="lead">توزيعات المواليد والتخرج والأعياد والزواجات، هدايا المعلمين والشركات، وستاند توزيعات مع موظف للتعبئة في المناسبة.</p>
+      <ul class="tags">
+        <li>توزيعات مواليد</li><li>توزيعات تخرج</li><li>توزيعات العيد</li><li>توزيعات زواج</li><li>هدايا شركات</li><li>ستاند توزيعات</li>
+      </ul>
+      <a class="btn btn-wa" data-wa="giveaways" href="https://wa.me/966581294778"><svg aria-hidden="true"><use href="#i-chat"/></svg>اطلب توزيعاتك</a>
+    </div>
   </div>
 </section>
 
@@ -320,6 +451,15 @@ footer a{text-decoration:none;font-weight:700}
         <a class="btn btn-ghost" data-track="call_click" href="tel:+966504456613"><svg aria-hidden="true"><use href="#i-phone"/></svg>اتصل بالكافيه</a>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="band" aria-label="قصة هجانه">
+  <div class="container">
+    <div><h2>قهوة وورد، وقصة بدأت بالورد</h2><p>نخدم الأفراد والشركات والجهات الحكومية والبنوك بالورد والقهوة وتنسيق المناسبات.</p></div>
+    <p><span class="yr">2019</span>بدأنا بالورد باسم «أنفاس الورد».</p>
+    <p><span class="yr">2020</span>بدأت «هجانه» للقهوة في حي الازدهار.</p>
+    <p><span class="yr">2025</span>دمجنا النشاطين بعد ما صار عملاؤنا يطلبون الورد وتنسيق الحفلات والكافيه المتنقل في مناسبة وحدة.</p>
   </div>
 </section>
 
@@ -347,7 +487,7 @@ footer a{text-decoration:none;font-weight:700}
 <footer>
   <div class="container">
     <span>© <span id="yr">2026</span> هجانه قهوة وورد · الرياض</span>
-    <span><a href="https://instagram.com/higanhksa" target="_blank" rel="noopener">انستغرام</a> · <a href="https://www.tiktok.com/@higanhksa" target="_blank" rel="noopener">تيك توك</a></span>
+    <span><a href="https://instagram.com/higanhksa" target="_blank" rel="noopener">انستغرام هجانه</a> · <a href="https://instagram.com/rosebksa" target="_blank" rel="noopener">انستغرام أنفاس الورد</a> · <a href="https://www.tiktok.com/@higanhksa" target="_blank" rel="noopener">تيك توك</a></span>
   </div>
 </footer>
 
@@ -369,7 +509,11 @@ footer a{text-decoration:none;font-weight:700}
     corporate:   'السلام عليكم، أبغى عرض ضيافة لجهة أو شركة\nنوع الفعالية: \nالتاريخ: \nعدد الحضور: ',
     newborn:     'السلام عليكم، أبغى ضيافة لاستقبال مولود\nالتاريخ: \nعدد الضيوف: ',
     winter:      'السلام عليكم، أبغى أستفسر عن عربة الشتاء\nالتاريخ: \nعدد الضيوف: ',
-    flowers:     'السلام عليكم، أبغى أطلب باقة ورد\nالمناسبة: \nالموعد: \nالألوان اللي أحبها: '
+    flowers:     'السلام عليكم، أبغى أطلب باقة ورد\nالمناسبة: \nالموعد: \nالألوان اللي أحبها: ',
+    events:      'السلام عليكم، أبغى أنسّق مناسبة مع هجانه\nنوع المناسبة: \nالتاريخ: \nالمكان: \nعدد الضيوف: \nالمطلوب (ورد، كوشة، ضيافة، ...): ',
+    weddings:    'السلام عليكم، أبغى تنسيق زواج أو ملكة\nالتاريخ: \nالمكان: \nعدد الضيوف: \nالمطلوب (كوشة، مسكة عروس، ورد، ضيافة، ...): ',
+    event_flowers: 'السلام عليكم، أبغى تنسيق ورد لفعالية\nنوع الفعالية: \nالتاريخ: \nالمكان: ',
+    giveaways:   'السلام عليكم، أبغى توزيعات لمناسبة\nنوع المناسبة: \nالعدد: \nالميزانية التقريبية: \nالموعد: '
   };
   // مصدر الزائر (يظهر بآخر رسالة الواتساب، ويوصل لـ GTM)
   var LABEL = {
