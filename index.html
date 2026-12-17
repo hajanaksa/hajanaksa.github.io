@@ -20,7 +20,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta property="og:image" content="https://hajanaksa.github.io/images/og.jpg">
 <meta property="og:url" content="https://hajanaksa.github.io/">
 <link rel="canonical" href="https://hajanaksa.github.io/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23b35a6e'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='white' font-family='Tahoma,Arial'%3E%D9%87%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="images/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/tajawal@5/400.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/tajawal@5/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/tajawal@5/700.css">
@@ -32,6 +35,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "name": "هجانه قهوة وورد",
   "url": "https://hajanaksa.github.io/",
   "image": "https://hajanaksa.github.io/images/cafe.jpg",
+  "logo": "https://hajanaksa.github.io/images/hajana-logo.png",
   "telephone": "+966504456613",
   "address": {
     "@type": "PostalAddress",
@@ -63,10 +67,9 @@ a{color:inherit}
 
 /* header */
 .site-header{position:sticky;top:0;z-index:40;background:rgba(251,246,239,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
-.site-header .container{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
-.brand{display:flex;align-items:baseline;gap:8px;text-decoration:none}
-.brand b{font-size:1.55rem;font-weight:800;letter-spacing:-.2px}
-.brand span{color:var(--rose);font-weight:700;font-size:.95rem}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:78px}
+.brand{display:flex;align-items:center;text-decoration:none;flex:none}
+.brand img{display:block;height:62px;width:auto}
 .nav{display:flex;gap:22px;font-weight:500}
 .nav a{text-decoration:none;color:var(--coffee)}
 .nav a:hover{color:var(--rose)}
@@ -146,7 +149,9 @@ h2{font-size:clamp(1.6rem,1.6vw + 1rem,2.3rem);line-height:1.3;margin:0 0 10px;f
 .addr svg{width:22px;height:22px;flex:none;margin-top:4px;color:#e7b7c1}
 
 footer{padding:34px 0 40px;color:var(--coffee);font-size:.95rem}
-footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.foot-id{display:flex;align-items:center;gap:14px}
+.foot-id img{display:block;height:64px;width:auto}
 footer a{text-decoration:none;font-weight:700}
 
 /* events */
@@ -182,6 +187,8 @@ footer a{text-decoration:none;font-weight:700}
 @media (max-width:760px){
   body{font-size:16px;padding-bottom:78px}
   .nav,.header-cta{display:none}
+  .site-header .container{min-height:68px}
+  .brand img{height:52px}
   .hero{padding:28px 0 20px}
   .hero .container,.split,.location-card{grid-template-columns:1fr}
   .hero-media .media{aspect-ratio:16/10}
@@ -231,8 +238,8 @@ footer a{text-decoration:none;font-weight:700}
 
 <header class="site-header">
   <div class="container">
-    <a class="brand" href="#top" aria-label="هجانه قهوة وورد">
-      <b>هجانه</b><span>قهوة وورد</span>
+    <a class="brand" href="#top">
+      <img src="images/hajana-logo.svg" alt="هجانه قهوة وورد" width="65" height="62">
     </a>
     <nav class="nav" aria-label="أقسام الصفحة">
       <a href="#events">تنسيق الحفلات</a>
@@ -486,7 +493,7 @@ footer a{text-decoration:none;font-weight:700}
 
 <footer>
   <div class="container">
-    <span>© <span id="yr">2026</span> هجانه قهوة وورد · الرياض</span>
+    <span class="foot-id"><img src="images/hajana-logo.svg" alt="" width="67" height="64" loading="lazy"><span>© <span id="yr">2026</span> هجانه قهوة وورد · الرياض</span></span>
     <span><a href="https://instagram.com/higanhksa" target="_blank" rel="noopener">انستغرام هجانه</a> · <a href="https://instagram.com/rosebksa" target="_blank" rel="noopener">انستغرام أنفاس الورد</a> · <a href="https://www.tiktok.com/@higanhksa" target="_blank" rel="noopener">تيك توك</a></span>
   </div>
 </footer>
